@@ -1,0 +1,66 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navtab{
+    position: sticky;
+    background-color: darkorange ;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 50px;
+    box-shadow: 3px 6px rgba(0,0,0,0.05);
+    color: blue;
+    
+}
+.navlogo{
+    font-size: 30px;
+    font-weight: bolder;
+}
+.navlist{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    font-weight: bold;
+}
+ .navlist a{
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    color: blue;
+}
+.navlist a:hover{
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    color:darkblue;
+}
+.navsign a{
+    font-size: 20px;
+
+}
+
+.navtab2{
+ background-color: darkorange ;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 45px;
+    position:absolute;
+    top: 85px; 
+    right: 0%;
+    box-shadow: 3px 6px rgba(0,0,0,0.05);
+    color: blue;
+}
+.navlogo2{
+    font-size: 30px;
+    font-weight: bolder;
+    width: 10px;
+    height: 10px;
+    object-fit: contain;
+} 
+}
